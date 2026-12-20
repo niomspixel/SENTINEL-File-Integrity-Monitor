@@ -160,23 +160,24 @@ baselines without crashing with a traceback.
 
 ### SENTINEL Command Centre
 
-![Command Centre](screenshots/10_command_centre.png)
+![Command Centre](Sentinel%20Command%20Center%2013-1.png)
 
 ### Real-Time File Tampering Detection
 
-![Integrity Detection](screenshots/07_automated_integrity_detection.png)
+![Integrity Detection](RTFT%20detection%2014-2.png)
 
 ### Offline Tampering Detection
 
-![Offline Detection](screenshots/09_offline_tamper_detection.png)
+![Offline Detection](Offline%20Tampering%20detection%20baseline-3.png)
 
 ### Security Event Logging
 
-![Security Logging](screenshots/24_startup_violation_logging.png)
+![Security Logging](Security%20event%20Logging%205-4.png)
 
 ### Corrupted Baseline Detection
 
-![Baseline Protection](screenshots/23_monitor_baseline_protection.png)
+![Baseline Protection](Corrupted%20baseline%2020-5.png)
+
 
 ## What I Learned
 
