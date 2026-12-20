@@ -1,0 +1,3 @@
+username=admin
+admin_access=false
+firewall=enabled

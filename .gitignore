@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local security data
+baseline.json
+baseline_backup.json
+security.log
+*.log
+
+# Temporary testing files
+protected_backup/
+protected/test_folder/
+protected/config_backup.txt
+
+# Editor configuration
+.vscode/
+
+# Sensitive environment variables
+.env
+.env.*
